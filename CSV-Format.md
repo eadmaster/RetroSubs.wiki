@@ -1,7 +1,7 @@
 colums: `region,start,len,hash,x_pos,y_pos,width_box,height_box,fg_color,bg_color,text`
 
 - `region` (required) : name of memory region to hash (core-dependent)
-- `start` (required) : start of memory region to hash (game-dependent, look in the tile viewer)
+- `start` (required) : start of memory region to hash (game-dependent, )
 - `len` (required) : length of memory region to hash (game-dependent, look in the tile viewer)
 - `hash` (required) : SHA-1 hash of memory region
 - `x_pos` (optional) : X coords of rendered text position
@@ -11,4 +11,8 @@ colums: `region,start,len,hash,x_pos,y_pos,width_box,height_box,fg_color,bg_colo
 - `fg_color` (optional) : foreground color (default to `FF000000` = black if missing)
 - `fg_color` (optional) : background color (default to `FFFFFFFF` = white if missing)
 - `text` (required) : text to render. Can contain newlines. Formatting tags are currently not supported.
+
+> [!TIP]
+> Look in the [Tile Viewer in Mesen2](https://i.imgur.com/FPfOjTT.png) to easily find the memory region to hash (usually the one where text is rendered).
+> To speedup the lua script, try to reuse the same `(region, start, len)` tuple in all the lines.
 
