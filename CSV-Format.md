@@ -14,5 +14,5 @@ colums: `region,start,len,hash,x_pos,y_pos,width_box,height_box,fg_color,bg_colo
 
 > [!TIP]
 > Look in the [Tile Viewer in Mesen2](https://i.imgur.com/FPfOjTT.png) to easily find the memory region to hash (usually the one where text is rendered).
-> To speedup the lua script, try to reuse the same `(region, start, len)` tuple in all the lines.
+> To speedup the lua script, try to reuse the same `(region, start, len)` tuple in multiple lines.
 
