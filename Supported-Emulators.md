@@ -1,6 +1,4 @@
-# Supported Emulators
-
-## Bizhawk
+# Bizhawk
 
 1. Install a [recent version of Bizhawk](https://github.com/TASEmulators/BizHawk/releases)
 2. Download this repository, and extract it (e.g. into `$HOME/opt/BizHawk/Lua`)
@@ -13,6 +11,6 @@ Or, directly from the cmdline:
 EmuHawk.exe --lua=$HOME/opt/BizHawk/Lua/RetroSubs.lua  AnySupportedRom.ext
 ````
 
-## RetroArch
+# RetroArch
 
 WIP
