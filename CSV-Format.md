@@ -1,9 +1,9 @@
 colums: `region,start,len,hash,x_pos,y_pos,width_box,height_box,fg_color,bg_color,text`
 
-- `region` (required) : name of memory region to hash (core-dependent)
-- `start` (required) : start of memory region to hash (game-dependent, )
+- `region` (required) : name of memory region to hash (game-dependent, look in the tile viewer)
+- `start` (required) : start of memory region to hash (game-dependent, look in the tile viewer)
 - `len` (required) : length of memory region to hash (game-dependent, look in the tile viewer)
-- `hash` (required) : SHA-1 hash of memory region
+- `hash` (required) : SHA-1 hash of memory region (obtained while running the script in the Lua console)
 - `x_pos` (optional) : X coords of rendered text position
 - `y_pos` (optional) : Y coords of rendered text position
 - `width_box` (optional) : width of the rendered text box (default to 0 = invisible if missing)
