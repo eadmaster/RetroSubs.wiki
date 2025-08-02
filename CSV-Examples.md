@@ -15,4 +15,4 @@ English translation of the the game introduction: [CSV](https://github.com/eadma
 
 # Princess Crown (Sat)
 
-English translation of the opening and some items: [CSV](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Princess%20Crown%20(Japan)%20(Rev%20A)%20(11M).csv)
+English translation of the opening and most items: [CSV](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Princess%20Crown%20(Japan)%20(Rev%20A)%20(11M).csv)
