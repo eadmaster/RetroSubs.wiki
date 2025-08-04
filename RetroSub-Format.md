@@ -8,7 +8,7 @@ The tables are only required to have these columns, in any order:
 - `start` (hex string) : start address of the memory region to hash (game-dependent, look in the tile viewer)
 - `len` (hex string) : length of the memory region to hash (game-dependent, look in the tile viewer)
 - `hash` (hex string) : SHA-1 hash of the memory region associated with the text  (obtained from the Bizhawk Lua console while running the script)
-- `text` (string) : text to render. Can contain newlines escapes (`\n`). Other formatting tags are currently not supported.
+- `text` (string) : text to render. Can contain newlines (`<br>`). Other formatting tags are currently not supported.
 
 > [!TIP]
 > Look in the [Tile Viewer in Mesen2](https://i.imgur.com/FPfOjTT.png) to easily find the memory region to hash (usually the one where text is rendered).
