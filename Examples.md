@@ -16,3 +16,11 @@ English translation of the the game introduction: [markdown](https://github.com/
 # Princess Crown (Sat)
 
 English translation of the opening and most items: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Princess%20Crown%20(Japan)%20(Rev%20A)%20(11M).retrosub)
+
+
+# Trinea (SNES)
+
+English translation of the the game opening: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Trinea%20(Japan).retrosub)
+
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo4.png?raw=true)
+
