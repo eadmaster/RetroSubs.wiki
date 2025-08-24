@@ -11,9 +11,9 @@ English translation of the the game introduction and the dialogues on the first 
 Translated some game dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Kaizou%20Choujin%20Shubibinman%20(J).retrosub)
 
 
-## Fray in Magical Adventure CD: Xak Gaiden (PCECD)
+# Fray in Magical Adventure CD: Xak Gaiden (PCECD)
 
-Translated some game dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
+Translated the status screen and some game dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
 
 # Trinea (SNES)
 
