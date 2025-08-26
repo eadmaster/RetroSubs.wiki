@@ -4,9 +4,10 @@
 English translation of the the game introduction and the dialogues on the first village: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
 
 
-# Kaizou Choujin Shubibinman / Shockman (PCE)
-
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)
+
+
+# Kaizou Choujin Shubibinman / Shockman (PCE)
 
 Translated some game dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Kaizou%20Choujin%20Shubibinman%20(J).retrosub)
 
