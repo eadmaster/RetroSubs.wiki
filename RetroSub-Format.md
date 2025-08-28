@@ -11,7 +11,7 @@ The tables are only required to have these columns, in any order:
 - `text` (string) : text to render. Can contain newlines (`<br>`). Other formatting tags are currently not supported.
 
 > [!TIP]
-> Look in the [Tile Viewer in Mesen2](https://i.imgur.com/FPfOjTT.png) to easily find the memory region to hash (usually the one where text is rendered).
+> Look in the [Tile Viewer in Mesen2](https://i.imgur.com/FPfOjTT.png) to easily find the memory region to hash (for fan translations is usually the one where the Japanese text is rendered).
 > To speedup the lua script, try to reuse the same `(region, start, len)` tuple in multiple lines.
 
 
