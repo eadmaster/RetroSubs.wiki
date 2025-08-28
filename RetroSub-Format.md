@@ -24,4 +24,5 @@ Optional columns to customize the text appearence:
 - `fg_color` (hex string, format AARRGGBB) : foreground color (default to `FF000000` = black if missing)
 - `bg_color` (hex string, format AARRGGBB) : background color (default to `FFFFFFFF` = white if missing)
 
-
+> [!TIP]
+> You can use the [RetroSubs_maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua) to speedup tables creation for games that have a lot of text.
