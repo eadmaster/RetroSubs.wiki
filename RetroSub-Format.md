@@ -12,7 +12,7 @@ The tables are only required to have these columns, in any order:
 
 > [!TIP]
 > Look in the [Tile Viewer in Mesen2](https://i.imgur.com/FPfOjTT.png) to easily find the memory region to hash (for fan translations is usually the one where the Japanese text is rendered).
-> To speedup the lua script, try to reuse the same `(region, start, len)` tuple in multiple lines.
+> To speedup the lua script, try to reuse the same `(region, start, len)` tuple in multiple rows.
 
 
 Optional columns to customize the text appearence:
