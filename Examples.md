@@ -11,10 +11,15 @@ English translation of the the game introduction and the dialogues on the first 
 
 Translated some game dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Kaizou%20Choujin%20Shubibinman%20(J).retrosub)
 
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo6.png?raw=true)
+
 
 # Fray in Magical Adventure CD: Xak Gaiden (PCECD)
 
 Translated the status screen and some game dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
+
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true)
+
 
 # Trinea (SNES)
 
@@ -26,6 +31,8 @@ English translation of the the game opening: [markdown](https://github.com/eadma
 # Princess Crown (Sat)
 
 English translation of the opening and most items: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Princess%20Crown%20(Japan)%20(Rev%20A)%20(11M).retrosub)
+
+<img width="441" height="336" alt="Image" src="https://github.com/user-attachments/assets/ee12a46e-c425-4d82-a10e-e4c223779562" />
 
 
 # Pyuu to Fuku! Jaguar - Byoo to Deru! Megane-kun (GBA)
