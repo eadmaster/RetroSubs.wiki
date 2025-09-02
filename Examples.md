@@ -1,7 +1,7 @@
 
 # Momotarou Katsugeki (PCE) 
 
-English translation of the the game introduction and the dialogues on the first 3 villages: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
+English translation of the the game introduction and dialogues of the first 3 villages: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)
 
@@ -15,7 +15,7 @@ Translated some game dialogues: [markdown](https://github.com/eadmaster/RetroSub
 
 # Fray in Magical Adventure CD: Xak Gaiden (PCECD)
 
-Translated the status screen and dialogues or the first 2 villages: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
+Translated the status screen and dialogues of the first 2 villages: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true)
 
