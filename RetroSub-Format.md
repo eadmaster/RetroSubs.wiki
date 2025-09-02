@@ -15,7 +15,9 @@ The tables are only required to have these columns, in any order:
 > To speedup the lua script, try to reuse the same `(region, start, len)` tuple in multiple rows.
 
 
-Optional columns to customize the text appearence:
+# Optional
+
+Columns to customize the text appearence:
 
 - `x_pos` (int) : X coords of rendered text position
 - `y_pos` (int) : Y coords of rendered text position
@@ -26,3 +28,13 @@ Optional columns to customize the text appearence:
 
 > [!TIP]
 > You can use the [RetroSubs_maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua) to speedup tables creation for games that have a lot of text.
+
+Embedded lua scripts to patch the memory or the ROM at runtime:
+
+````
+```lua
+-- comment
+memory.write_bytes_as_array(0x000197FB, {string.byte('ITEMS',1,5)}, "ROM")
+memory.write_bytes_as_array(0x00019802, {string.byte('SKIL',1,4)}, "ROM")
+```
+````
