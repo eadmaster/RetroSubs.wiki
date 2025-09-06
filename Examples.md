@@ -15,7 +15,7 @@ Translated some game dialogues: [markdown](https://github.com/eadmaster/RetroSub
 
 # Fray in Magical Adventure CD: Xak Gaiden (PCECD)
 
-Translated the status screen and dialogues of the first 2 villages: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
+Translated the status screen and dialogues of the first 3 villages: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true)
 
@@ -43,6 +43,6 @@ English translation of the the game introduction: [markdown](https://github.com/
 
 # Densetsu no Stafy 4 (NDS) 
 
-English translation of the opening and the dialogues on the first town: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Densetsu%20no%20Stafy%204%20(Japan).retrosub)
+English translation of the opening: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Densetsu%20no%20Stafy%204%20(Japan).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo5.png?raw=true)
