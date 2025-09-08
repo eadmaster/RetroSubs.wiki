@@ -5,13 +5,13 @@ English translation of the the game introduction and dialogues of the first 5 vi
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)
 
-
+<!--
 # Kaizou Choujin Shubibinman / Shockman (PCE)
 
 Translated some game dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Kaizou%20Choujin%20Shubibinman%20(J).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo6.png?raw=true)
-
+-->
 
 # Fray in Magical Adventure CD: Xak Gaiden (PCECD)
 
