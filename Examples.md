@@ -5,6 +5,8 @@ English translation of the the game introduction and dialogues of the first 5 vi
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)
 
+[demo video](https://www.youtube.com/watch?v=a1kl_M71MAo)
+
 <!--
 # Kaizou Choujin Shubibinman / Shockman (PCE)
 
@@ -19,6 +21,8 @@ Translated the status screen and dialogues of the first 3 villages: [markdown](h
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true)
 
+[demo video](https://www.youtube.com/watch?v=JqgeYeYkqLA)
+
 
 # Trinea (SNES)
 
@@ -26,6 +30,7 @@ English translation of the the game opening: [markdown](https://github.com/eadma
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo4.png?raw=true)
 
+[demo video](https://www.youtube.com/watch?v=ZuziMDyZ-W4)
 
 # Princess Crown (Sat)
 
