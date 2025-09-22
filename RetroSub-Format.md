@@ -17,6 +17,8 @@ The tables are only required to have these columns, in any order:
 
 # Optional
 
+## Textbox customization
+
 Columns to customize the text appearence:
 
 - `x_pos` (int) : X coords of rendered text position
@@ -29,7 +31,9 @@ Columns to customize the text appearence:
 > [!TIP]
 > You can use the [RetroSubs_maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua) to speedup tables creation for games that have a lot of text.
 
-Embedded lua scripts to patch the memory or the ROM at runtime (executed only once):
+## Embedded scripts
+
+Embedded lua scripts to patch the memory or the ROM at loading time (executed only once):
 
 ````
 ```lua
