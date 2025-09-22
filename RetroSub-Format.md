@@ -29,7 +29,7 @@ Columns to customize the text appearence:
 > [!TIP]
 > You can use the [RetroSubs_maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua) to speedup tables creation for games that have a lot of text.
 
-Embedded lua scripts to patch the memory or the ROM at runtime:
+Embedded lua scripts to patch the memory or the ROM at runtime (executed only once):
 
 ````
 ```lua
@@ -38,3 +38,5 @@ memory.write_bytes_as_array(0x000197FB, {string.byte('ITEMS',1,5)}, "ROM")
 memory.write_bytes_as_array(0x00019802, {string.byte('SKIL',1,4)}, "ROM")
 ```
 ````
+
+You can use all [BizHawk API](https://tasvideos.org/Bizhawk/LuaFunctions) inside this block.
