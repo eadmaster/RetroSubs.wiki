@@ -4,9 +4,9 @@ You can use headers to organize the document in sections (e.g. title screen, opt
 
 The tables are only required to have these columns, in any order:
 
-- `region` (string) : name of the memory region to hash (game-dependent, look in the tile viewer)
-- `start` (hex string) : start address of the memory region to hash (game-dependent, look in the tile viewer)
-- `len` (hex string) : length of the memory region to hash (game-dependent, look in the tile viewer)
+- `region` (string) : name of the memory region to hash (game-dependent)
+- `start` (hex string) : start address of the memory region to hash (game-dependent)
+- `len` (hex string) : length of the memory region to hash (game-dependent)
 - `hash` (hex string) : SHA-1 hash of the memory region associated with the text  (obtained from the Bizhawk Lua console while running the script)
 - `text` (string) : text to render. Can contain newlines (`<br>`). Other formatting tags are currently not supported.
 
