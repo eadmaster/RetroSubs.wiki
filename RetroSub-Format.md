@@ -21,10 +21,11 @@ The tables are only required to have these columns, in any order:
 
 Columns to customize the text appearence:
 
-- `x_pos` (int) : X coords of rendered text position
-- `y_pos` (int) : Y coords of rendered text position
+- `x_pos` (int) : X coord of rendered textbox (top-left corner)
+- `y_pos` (int) : Y coord of rendered textbox (top-left corner)
 - `width_box` (int) : width of the rendered text box (default to 0 = invisible if missing)
 - `height_box` (int) : height of the rendered text box (default to 0 = invisible if missing)
+- `font_size` : font size in pixels (default to 12 if missing)
 - `fg_color` (hex string, format AARRGGBB) : foreground color (default to `FF000000` = black if missing)
 - `bg_color` (hex string, format AARRGGBB) : background color (default to `FFFFFFFF` = white if missing)
 
