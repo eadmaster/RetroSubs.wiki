@@ -32,11 +32,12 @@ Translated the game opening only: [markdown](https://github.com/eadmaster/RetroS
 
 Feel free to fork and continue these.
 
-## Princess Crown (Sat)
 
-Translated opening and items only: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Princess%20Crown%20(Japan)%20(Rev%20A)%20(11M).retrosub)
+## Densetsu no Stafy 4 (NDS) 
 
-<img width="441" height="336" alt="Image" src="https://github.com/user-attachments/assets/ee12a46e-c425-4d82-a10e-e4c223779562" />
+Translation of the opening only: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Densetsu%20no%20Stafy%204%20(Japan).retrosub)
+
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo5.png?raw=true)
 
 
 ## Pyuu to Fuku! Jaguar - Byoo to Deru! Megane-kun (GBA)
@@ -46,11 +47,13 @@ Translation of the the opening only: [markdown](https://github.com/eadmaster/Ret
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo2.png?raw=true)
 
 
-## Densetsu no Stafy 4 (NDS) 
+## Princess Crown (Sat)
 
-Translation of the opening only: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Densetsu%20no%20Stafy%204%20(Japan).retrosub)
+Translated opening and items only: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Princess%20Crown%20(Japan)%20(Rev%20A)%20(11M).retrosub)
 
-![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo5.png?raw=true)
+<img width="441" height="336" alt="Image" src="https://github.com/user-attachments/assets/ee12a46e-c425-4d82-a10e-e4c223779562" />
+
+
 
 <!--
 # Kaizou Choujin Shubibinman / Shockman (PCE)
