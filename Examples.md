@@ -2,7 +2,7 @@
 
 ## Momotarou Katsugeki (PCE) 
 
-English translation of the the game introduction and dialogues of the first 5 villages: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
+Translated menu screens, introduction and dialogues of the first 5 villages: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)
 
