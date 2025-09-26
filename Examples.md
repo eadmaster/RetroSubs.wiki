@@ -33,7 +33,7 @@ English translation of the the game opening: [markdown](https://github.com/eadma
 
 [demo video](https://www.youtube.com/watch?v=ZuziMDyZ-W4)
 
-# Fan Translations discontinued
+# Discontinued
 
 Feel free to fork and continue these.
 
