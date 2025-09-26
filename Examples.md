@@ -27,7 +27,9 @@ Translated the status screen and ~80% dialogues: [markdown](https://github.com/e
 
 ## Trinea (SNES)
 
-English translation of the the game opening: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Trinea%20(Japan).retrosub)
+Translated the game opening only: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Trinea%20(Japan).retrosub)
+
+(Looking for help to dump the script)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo4.png?raw=true)
 
