@@ -41,7 +41,7 @@ Feel free to fork and continue these.
 
 ## Princess Crown (Sat)
 
-English translation of the opening and most items: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Princess%20Crown%20(Japan)%20(Rev%20A)%20(11M).retrosub)
+Translated opening and items only: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Princess%20Crown%20(Japan)%20(Rev%20A)%20(11M).retrosub)
 
 <img width="441" height="336" alt="Image" src="https://github.com/user-attachments/assets/ee12a46e-c425-4d82-a10e-e4c223779562" />
 
