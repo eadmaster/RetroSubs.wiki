@@ -9,7 +9,7 @@ Translated menu screens, introduction and dialogues of the first 6 villages: [ma
 [demo video](https://www.youtube.com/watch?v=a1kl_M71MAo)
 
 
-## Fray in Magical Adventure CD: Xak Gaiden (PCECD)
+## Fray CD: Xak Gaiden (PCECD)
 
 Translated the status screen and ~80% dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
 
