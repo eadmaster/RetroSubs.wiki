@@ -11,7 +11,7 @@ Translated menu screens, introduction and dialogues of the first 6 villages: [ma
 
 ## Fray CD: Xak Gaiden (PCECD)
 
-Translated the status screen and ~80% dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
+Translated the status screen and all dialogues until the final boss: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true)
 
