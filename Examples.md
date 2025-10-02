@@ -2,7 +2,7 @@
 
 ## Momotarou Katsugeki (PCE) 
 
-Translated menu screens, introduction and all dialogues until the last village: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
+Translated menu screens, introduction and almost all dialogues until the end: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)
 
