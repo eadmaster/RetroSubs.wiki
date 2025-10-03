@@ -9,4 +9,5 @@ Well-known issue with Bizhawk, [workaround here](https://github.com/TASEmulators
 Solution: reload the lua script.	
 
 ## Can be used on real hardware?
-Possibly with some modding yes, e.g. see [this project](https://github.com/odelot/nes-ra-adapter).
+
+Possibly with some modding, yes, but it depends on the machine hardware  capabilities (unlikely on 8-bit and 16-bit systems)
