@@ -8,6 +8,8 @@ Well-known issue with Bizhawk, [workaround here](https://github.com/TASEmulators
 ## Text stuck onscreen, or not appearing after a savestate load
 Solution: reload the lua script.	
 
+<!--
 ## Can be used on real hardware?
 
-Possibly with some modding, yes, but it depends on the machine hardware  capabilities (unlikely on 8-bit and 16-bit systems)
+Possibly with some modding, yes, but it depends on the machine hardware capabilities (unlikely on 8-bit and 16-bit systems)
+--!
