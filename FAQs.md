@@ -11,5 +11,6 @@ Solution: reload the lua script.
 <!--
 ## Can be used on real hardware?
 
-Possibly with some modding, yes, but it depends on the machine hardware capabilities (unlikely on 8-bit and 16-bit systems)
+Possibly with some modding, yes, but it depends on the machine hardware capabilities (unlikely on 8-bit and 16-bit systems).
+To investigate https://github.com/C0mposer/C-Game-Modding-Utility
 --!
