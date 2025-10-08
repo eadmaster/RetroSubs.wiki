@@ -2,7 +2,7 @@
 
 ## Momotarou Katsugeki (PCE) 
 
-Translated menu screens, introduction and almost all dialogues until the end: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
+Translated menu screens, introduction and all dialogues until the end: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)
 
@@ -11,7 +11,7 @@ Translated menu screens, introduction and almost all dialogues until the end: [m
 
 ## Fray CD: Xak Gaiden (PCECD)
 
-Translated the status screen and all dialogues until the end (voiced cutscenes excluded): [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
+Translated the menu screens and all dialogues until the end (voiced cutscenes excluded): [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true)
 
