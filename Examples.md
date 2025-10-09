@@ -22,7 +22,7 @@ Translated the menu screens and all dialogues until the end (voiced cutscenes ex
 
 Translated the game opening only: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Trinea%20(Japan).retrosub)
 
-(Looking for help to dump the script)
+[Looking for help to dump the script](https://www.romhacking.net/forum/index.php?topic=40638.0)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo4.png?raw=true)
 
