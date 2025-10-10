@@ -1,4 +1,4 @@
-# Fan Translations in progress
+# Fan Translations
 
 ## Momotarou Katsugeki (PCE) 
 
