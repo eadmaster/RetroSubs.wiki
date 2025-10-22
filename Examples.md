@@ -20,11 +20,12 @@ Translated the menu screens and all dialogues until the end (voiced cutscenes ex
 
 ## Trinea (SNES)
 
-Translated the game opening only: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Trinea%20(Japan).retrosub)
+Translated the opening and the initial part of Sara story: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Trinea%20(Japan).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo4.png?raw=true)
 
 [demo video](https://www.youtube.com/watch?v=ZuziMDyZ-W4)
+
 
 # Discontinued
 
