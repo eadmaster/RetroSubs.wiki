@@ -38,3 +38,4 @@ Feel free to fork and continue these:
 ([shot](https://github.com/user-attachments/assets/ee12a46e-c425-4d82-a10e-e4c223779562))
  - **Popful Mail (PCECD)**: [translated only a few lines](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/PopfulMail%20(Japan).retrosub) ([shot](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo6.png?raw=true))
  - **Basted (PCECD)**: [translated some battle dialogues and the overworld menu](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Basted%20(Japan).retrosub)
+- **Moonlight Lady (PCECD)**: [translated some dialogues at the start of the game](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Moonlight%20Lady%20(Japan).retrosub)
