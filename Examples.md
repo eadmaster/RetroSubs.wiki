@@ -29,7 +29,7 @@ Translated the opening and the initial part of Sara story: [markdown](https://gi
 
 # Discontinued
 
-Feel free to fork and continue these:
+Feel free to use these as a template/starting point for your project:
 
  - **Densetsu no Stafy 4 (NDS)**: [opening translation](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Densetsu%20no%20Stafy%204%20(Japan).retrosub) ([shot](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo5.png?raw=true))
  - **Pinobee & Phoebee (GBA)**: [translated only a few lines](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Pinobee%20%26%20Phoebee%20(Japan).retrosub)
