@@ -24,6 +24,6 @@ The usual process consists of 4 steps:
  2. **Find the RAM areas to hash**
     - Recommended tools: [Mesen2](https://github.com/SourMesen/Mesen2), and its [excellent Tile Viewer](https://i.imgur.com/FPfOjTT.png) (makes it very easy to find where the text is rendered in RAM).
  3. **Dialog design, translation and hashes generation**
-    - Recommended tools: [BizHawk](https://tasvideos.org/Bizhawk) and the [RetroSub Maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua), your favorite graphics editor (used to find the screen coordinates and colors).
+    - Recommended tools: [BizHawk](https://tasvideos.org/Bizhawk) and the [RetroSub Maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua), your favorite graphics editor (used to find the correct screen coordinates and colors).
  4. **Testing and release**
     - Recommended tools: [BizHawk](https://tasvideos.org/Bizhawk) and the [RetroSub script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua) (enable debug mode and manually reload after every change, check the console for errors), your favorite text editor with markdown support.
