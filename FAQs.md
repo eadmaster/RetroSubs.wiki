@@ -27,3 +27,13 @@ The usual process consists of 4 steps:
     - Recommended tools: [BizHawk](https://tasvideos.org/Bizhawk) and the [RetroSub Maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua), your favorite graphics editor (used to find the correct screen coordinates and colors).
  4. **Testing and release**
     - Recommended tools: [BizHawk](https://tasvideos.org/Bizhawk) and the [RetroSub script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua) (enable debug mode and manually reload after every change, check the console for errors), your favorite text editor with markdown support.
+
+> [!TIP]
+> For an easy start look at the [examples](https://github.com/eadmaster/RetroSubs/wiki/Examples).
+
+
+## Why not statically patching the ROMs directly?
+
+Because it is easier, since you are avoiding most traditional ROM hacking issues, like space limitations, text compression, font replacement, pointers rewriting, etc.
+
+[Long explanation of the differences](https://youtube.com/watch?v=9gXbcYPYpaY)
