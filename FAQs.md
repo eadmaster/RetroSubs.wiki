@@ -32,7 +32,7 @@ The usual process consists of 4 steps:
 > For an easy start look at the [examples](https://github.com/eadmaster/RetroSubs/wiki/Examples).
 
 
-## Why not statically patching the ROMs directly?
+## Why not statically patching the ROM directly?
 
 Because it is easier, since you are avoiding most traditional ROM hacking issues, like space limitations, text compression, font replacement, pointers rewriting, etc.
 
