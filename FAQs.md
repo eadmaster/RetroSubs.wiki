@@ -8,10 +8,18 @@ Well-known issue with Bizhawk, [workaround here](https://github.com/TASEmulators
 ## Text stuck onscreen, or not appearing after a savestate load
 Solution: reload the lua script.	
 
-## Unable to find domain VRAM1 Error
+## Unable to find domain XXX Error
 
-For PC Engine games, use the "PCEHawk" core in BizHawk (menu "Config->Preferred Cores->PCE | PCECD |SGX->PCEHawk").
-In RetroArch use the [Beetle PCE Fast core](https://github.com/libretro/beetle-pce-fast-libretro). (Other cores don't have VRAM access.)
+Use these emulation cores:
+
+| System | BizHawk | RetroArch |
+| ------------ |------ | ------------ |
+| PC Engine | PCEHawk | [Beetle PCE Fast core](https://github.com/libretro/beetle-pce-fast-libretro) |
+| SNES | Snes9x  | [Snes9x](https://github.com/libretro/snes9x/) |
+| Saturn | Saturnus  |  |
+| GBA | mGBA  | [mGBA](https://github.com/libretro/mgba/) |
+
+To change the default core in BizHawk, use the menu "Config->Preferred Cores->PCE | PCECD |SGX->PCEHawk". Then restart.
 
 
 ## How can I use this to translate game X?
