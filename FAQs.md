@@ -9,7 +9,6 @@ Well-known issue with Bizhawk, [workaround here](https://github.com/TASEmulators
 Solution: reload the lua script.	
 
 ## Unable to find domain XXX Error
-
 Use these emulation cores:
 
 | System | BizHawk | RetroArch |
@@ -19,7 +18,7 @@ Use these emulation cores:
 | Saturn | Saturnus  |  |
 | GBA | mGBA  | [mGBA](https://github.com/libretro/mgba/) |
 
-To change the default core in BizHawk, use the menu "Config->Preferred Cores->PCE | PCECD |SGX->PCEHawk". Then restart.
+To change default cores in BizHawk, use the menu "Config->Preferred Cores". Then restart.
 
 
 ## How can I use this to translate game X?
