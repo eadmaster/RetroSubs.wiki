@@ -15,6 +15,11 @@ Possibly with some modding, yes, but it depends on the machine hardware capabili
 To investigate https://github.com/C0mposer/C-Game-Modding-Utility
 -->
 
+## Error Unable to find domain VRAM1
+
+For PC Engine games, use the "PCEHawk" core in BizHawk (menu "Config->Preferred Cores->PCE | PCECD |SGX->PCEHawk"). In RetroArch use the [text](https://github.com/libretro/beetle-pce-fast-libretro). Other cores lack VRAM access.
+
+
 ## How can I use this to translate game X?
 
 The usual process consists of 4 steps:
