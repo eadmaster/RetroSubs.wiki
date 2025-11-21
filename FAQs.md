@@ -8,16 +8,10 @@ Well-known issue with Bizhawk, [workaround here](https://github.com/TASEmulators
 ## Text stuck onscreen, or not appearing after a savestate load
 Solution: reload the lua script.	
 
-<!--
-## Can be used on real hardware?
+## Unable to find domain VRAM1 Error
 
-Possibly with some modding, yes, but it depends on the machine hardware capabilities (unlikely on 8-bit and 16-bit systems).
-To investigate https://github.com/C0mposer/C-Game-Modding-Utility
--->
-
-## Error Unable to find domain VRAM1
-
-For PC Engine games, use the "PCEHawk" core in BizHawk (menu "Config->Preferred Cores->PCE | PCECD |SGX->PCEHawk"). In RetroArch use the [text](https://github.com/libretro/beetle-pce-fast-libretro). Other cores lack VRAM access.
+For PC Engine games, use the "PCEHawk" core in BizHawk (menu "Config->Preferred Cores->PCE | PCECD |SGX->PCEHawk").
+In RetroArch use the [Beetle PCE Fast core](https://github.com/libretro/beetle-pce-fast-libretro). (Other cores don't have VRAM access.)
 
 
 ## How can I use this to translate game X?
@@ -36,9 +30,16 @@ The usual process consists of 4 steps:
 > [!TIP]
 > For an easy start look at the [examples](https://github.com/eadmaster/RetroSubs/wiki/Examples).
 
-
 ## Why not statically patching the ROM directly?
 
 Because it is easier, since you are avoiding most traditional ROM hacking issues, like space limitations, text compression, font replacement, pointers rewriting, etc.
 
 [Long explanation of the differences](https://youtube.com/watch?v=9gXbcYPYpaY)
+
+
+<!--
+## Can be used on real hardware?
+
+Possibly with some modding, yes, but it depends on the machine hardware capabilities (unlikely on 8-bit and 16-bit systems).
+To investigate https://github.com/C0mposer/C-Game-Modding-Utility
+-->
