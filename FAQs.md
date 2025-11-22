@@ -13,10 +13,14 @@ Use these emulation cores:
 
 | System | BizHawk | RetroArch |
 | ------------ |------ | ------------ |
-| PC Engine | PCEHawk | [Beetle PCE Fast core](https://github.com/libretro/beetle-pce-fast-libretro) |
+| PC Engine | PCEHawk | Beetle PCE Fast core built after [this PR](https://github.com/libretro/beetle-pce-fast-libretro/pull/236) |
+| NES | | (none) |
 | SNES | Snes9x  | [Snes9x](https://github.com/libretro/snes9x/) |
-| Saturn | Saturnus  |  |
-| GBA | mGBA  | [mGBA](https://github.com/libretro/mgba/) |
+| GBx, GBA | mGBA  | [mGBA](https://github.com/libretro/mgba/) |
+| NDS | MelonDS | MelonDS |
+| Saturn | Saturnus  | (none) |
+| PS1 | Nymashock | (none) |
+
 
 To change default cores in BizHawk, use the menu "Config->Preferred Cores". Then restart.
 
