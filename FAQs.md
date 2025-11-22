@@ -13,9 +13,9 @@ Use these emulation cores:
 
 | System | BizHawk | RetroArch |
 | ------------ |------ | ------------ |
-| PC Engine | PCEHawk | Beetle PCE Fast core built after [this PR](https://github.com/libretro/beetle-pce-fast-libretro/pull/236) |
-| SNES | Snes9x  | [Snes9x](https://github.com/libretro/snes9x/) |
-| GBx, GBA | mGBA  | [mGBA](https://github.com/libretro/mgba/) |
+| PC Engine | PCEHawk | Beetle PCE Fast, built after [this PR](https://github.com/libretro/beetle-pce-fast-libretro/pull/236) |
+| SNES | Snes9x | Snes9x |
+| GBx, GBA | mGBA | mGBA |
 | NDS | MelonDS | MelonDS |
 | Saturn | Saturnus  |  |
 | PS1 | Nymashock |  |
