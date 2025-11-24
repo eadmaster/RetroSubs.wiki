@@ -11,7 +11,7 @@ The tables are only required to have these columns, in any order:
 - `text` (string) : text to render. Supported tags:
   - `<br>` = newline
   - `<clear>` = forced text clear (useful for stuck text)                          
-  - `<sleep>` = sleep after current line (useful for fast-scrolling text)
+  - `<sleep>` = sleep after current line for 1s (useful for fast-scrolling text)
 
 > [!TIP]
 > To speedup the lua script, try to reuse the same `(region, start, len)` tuple in multiple rows.
