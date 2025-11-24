@@ -7,7 +7,7 @@ The tables are only required to have these columns, in any order:
 - `region` (string) : name of the memory region to hash (game-dependent)
 - `start` (hex string) : start address of the memory region to hash (game-dependent)
 - `len` (hex string) : length of the memory region to hash (game-dependent)
-- `hash` (hex string) : SHA-1 hash of the memory region associated with the text  (obtained from the Bizhawk Lua console while running the script)
+- `hash` (hex string) : SHA-1 hash of the memory region associated with the text
 - `text` (string) : text to render. Supported tags:
   - `<br>` = newline
   - `<clear>` = forced text clear (useful for stuck text)                          
@@ -15,6 +15,10 @@ The tables are only required to have these columns, in any order:
 
 > [!TIP]
 > To speedup the lua script, try to reuse the same `(region, start, len)` tuple in multiple rows.
+
+
+> [!TIP]
+> You can use the [RetroSubs_maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua) for easier tables creation.
 
 
 # Optional
@@ -31,8 +35,6 @@ Columns to customize the text appearence:
 - `fg_color` (hex string, format AARRGGBB) : foreground color (default to `FF000000` = black if missing)
 - `bg_color` (hex string, format AARRGGBB) : background color (default to `FFFFFFFF` = white if missing)
 
-> [!TIP]
-> You can use the [RetroSubs_maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua) to speedup tables creation for games that have a lot of text.
 
 ## Embedded scripts
 
