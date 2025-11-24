@@ -7,7 +7,7 @@ The tables are only required to have these columns, in any order:
 - `region` (string) : name of the memory region to hash (game-dependent)
 - `start` (hex string) : start address of the memory region to hash (game-dependent)
 - `len` (hex string) : length of the memory region to hash (game-dependent)
-- `hash` (hex string) : SHA-1 hash of the memory region associated with the text
+- `hash` (hex string) : SHA-1 hash of the memory region associated with the text to render
 - `text` (string) : text to render. Supported tags:
   - `<br>` = newline
   - `<clear>` = forced text clear (useful for stuck text)                          
@@ -16,9 +16,8 @@ The tables are only required to have these columns, in any order:
 > [!TIP]
 > To speedup the lua script, try to reuse the same `(region, start, len)` tuple in multiple rows.
 
-
 > [!TIP]
-> You can use the [RetroSubs_maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua) for easier tables creation.
+> Use the [RetroSubs_maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua) for easier tables creation.
 
 
 # Optional
@@ -38,7 +37,7 @@ Columns to customize the text appearence:
 
 ## Embedded scripts
 
-Embedded lua scripts can be used to patch the memory or the ROM at loading time (executed only once):
+Embedded lua scripts can be used to patch the memory or the ROM at loading time (executed only once). Example:
 
 ````
 ```lua
