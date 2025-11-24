@@ -8,10 +8,12 @@ The tables are only required to have these columns, in any order:
 - `start` (hex string) : start address of the memory region to hash (game-dependent)
 - `len` (hex string) : length of the memory region to hash (game-dependent)
 - `hash` (hex string) : SHA-1 hash of the memory region associated with the text  (obtained from the Bizhawk Lua console while running the script)
-- `text` (string) : text to render. Can contain newlines (`<br>`). Other formatting tags are currently not supported.
+- `text` (string) : text to render. Supported tags:
+  - `<br>` = newline
+  - `<clear>` = forced text clear (useful for stuck text)                          
+  - `<sleep>` = sleep after current line (useful for fast-scrolling text)
 
 > [!TIP]
-> Look in the [Tile Viewer in Mesen2](https://i.imgur.com/FPfOjTT.png) to easily find the memory region to hash (for fan translations is usually the one where the Japanese text is rendered).
 > To speedup the lua script, try to reuse the same `(region, start, len)` tuple in multiple rows.
 
 
@@ -34,7 +36,7 @@ Columns to customize the text appearence:
 
 ## Embedded scripts
 
-Embedded lua scripts to patch the memory or the ROM at loading time (executed only once):
+Embedded lua scripts can be used to patch the memory or the ROM at loading time (executed only once):
 
 ````
 ```lua
@@ -44,4 +46,4 @@ memory.write_bytes_as_array(0x00019802, {string.byte('SKIL',1,4)}, "ROM")
 ```
 ````
 
-You can use all [BizHawk API](https://tasvideos.org/Bizhawk/LuaFunctions) inside this block.
+All [BizHawk API](https://tasvideos.org/Bizhawk/LuaFunctions) can be used inside this block.
