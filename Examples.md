@@ -27,7 +27,7 @@ Translated the opening and the initial part of Sara story: [markdown](https://gi
 [demo video](https://www.youtube.com/watch?v=ZuziMDyZ-W4)
 
 
-# Discontinued
+# Small Demos
 
 Feel free to use these as a template/starting point for your project:
 
