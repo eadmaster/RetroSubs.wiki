@@ -6,7 +6,7 @@ Translated menu screens, introduction and all dialogues until the end: [markdown
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)
 
-[demo video](https://www.youtube.com/watch?v=a1kl_M71MAo)
+[Demo video](https://www.youtube.com/watch?v=a1kl_M71MAo)
 
 
 ## Fray CD: Xak Gaiden (PCECD)
@@ -15,7 +15,7 @@ Translated the menu screens and all dialogues until the end (voiced cutscenes ex
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true)
 
-[demo video](https://www.youtube.com/watch?v=JqgeYeYkqLA)
+[Demo video](https://www.youtube.com/watch?v=JqgeYeYkqLA)
 
 
 ## Trinea (SNES)
@@ -24,8 +24,14 @@ Translated the opening and the initial part of Sara story: [markdown](https://gi
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo4.png?raw=true)
 
-[demo video](https://www.youtube.com/watch?v=ZuziMDyZ-W4)
+[Demo video](https://www.youtube.com/watch?v=ZuziMDyZ-W4)
 
+
+## GS Mikami (SNES)
+
+Translated all the stage intro cutscenes: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/GS%20Mikami%20-%20Joreishi%20wa%20Nice%20Body%20(Japan).retrosub)
+
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo8.png?raw=true)
 
 # Small Demos
 
