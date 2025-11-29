@@ -29,9 +29,9 @@ Translated the opening and the initial part of Sara story: [markdown](https://gi
 
 ## GS Mikami (SNES)
 
-Translated all the stage intro cutscenes: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/GS%20Mikami%20-%20Joreishi%20wa%20Nice%20Body%20(Japan).retrosub)
+Translated all the stage opening cutscenes: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/GS%20Mikami%20-%20Joreishi%20wa%20Nice%20Body%20(Japan).retrosub)
 
-![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo8.png?raw=true)
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo9.png?raw=true)
 
 # Small Demos
 
