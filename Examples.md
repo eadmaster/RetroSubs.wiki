@@ -4,27 +4,21 @@
 
 Translated menu screens, introduction and all dialogues until the end: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
 
-![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)
-
-[Demo video](https://www.youtube.com/watch?v=a1kl_M71MAo)
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)  [Demo video](https://www.youtube.com/watch?v=a1kl_M71MAo)
 
 
 ## Fray CD: Xak Gaiden (PCECD)
 
 Translated the menu screens and all dialogues until the end (voiced cutscenes excluded): [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
 
-![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true)
-
-[Demo video](https://www.youtube.com/watch?v=JqgeYeYkqLA)
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true) [Demo video](https://www.youtube.com/watch?v=JqgeYeYkqLA)
 
 
 ## Trinea (SNES)
 
 Translated the opening and the initial part of Sara story: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Trinea%20(Japan).retrosub)
 
-![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo4.png?raw=true)
-
-[Demo video](https://www.youtube.com/watch?v=ZuziMDyZ-W4)
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo4.png?raw=true) [Demo video](https://www.youtube.com/watch?v=ZuziMDyZ-W4)
 
 
 ## GS Mikami (SNES)
@@ -32,6 +26,7 @@ Translated the opening and the initial part of Sara story: [markdown](https://gi
 Translated all the stage opening cutscenes: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/GS%20Mikami%20-%20Joreishi%20wa%20Nice%20Body%20(Japan).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo9.png?raw=true)
+
 
 # Small Demos
 
@@ -45,4 +40,4 @@ Feel free to use these as a template/starting point for your project:
  - **Pyuu to Fuku! Jaguar - Byoo to Deru! Megane-kun (GBA)**: [opening translation](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Pyuu%20to%20Fuku!%20Jaguar%20-%20Byoo%20to%20Deru!%20Megane-kun%20(Japan).retrosub) ([shot](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo2.png?raw=true))
  - **Densetsu no Stafy 4 (NDS)**: [opening translation](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Densetsu%20no%20Stafy%204%20(Japan).retrosub) ([shot](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo5.png?raw=true))
 
-(more in the [retrosub directory](https://github.com/eadmaster/RetroSubs/tree/main/RetroSubs))
+(more in the [RetroSub directory](https://github.com/eadmaster/RetroSubs/tree/main/RetroSubs))
