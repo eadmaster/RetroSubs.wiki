@@ -42,14 +42,6 @@ The usual process consists of 4 steps:
 
 ## Why not statically patch the ROM directly?
 
-Because it is easier and faster, since you are avoiding most traditional ROM hacking issues, like space limitations, text compression, font replacement, pointers rewriting, etc.
+Because it's easier and faster with Lua scripting, since you are avoiding most traditional ROM hacking issues, like space limitations, text compression, font replacement, pointers rewriting, etc.
 
 [Long explanation of the differences](https://youtube.com/watch?v=9gXbcYPYpaY)
-
-
-<!--
-## Can be used on real hardware?
-
-Possibly with some modding, yes, but it depends on the machine hardware capabilities (unlikely on 8-bit and 16-bit systems).
-To investigate https://github.com/C0mposer/C-Game-Modding-Utility
--->
