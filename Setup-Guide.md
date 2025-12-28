@@ -1,13 +1,13 @@
 # BizHawk
 
-## On Windows (easy)
+## Initial setup on Windows (easy)
 
 1. Download and extract the latest [AIO pack release](https://github.com/eadmaster/RetroSubs/releases).
 2. Extract the supported roms listed in `_EXTRACT_ROMS_HERE.sfv` in the same path.
 3. Double-click on a .bat file to launch the corresponding game with the retrosub.
 
 
-## Manual
+## Manual setup / update
 
 1. Install the [latest version of BizHawk](https://github.com/TASEmulators/BizHawk/releases)
 2. Set "PCEHawk" as the default PCE core (menu "Config->Preferred Cores").
