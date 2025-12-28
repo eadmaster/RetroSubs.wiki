@@ -1,5 +1,14 @@
 # BizHawk
 
+## On Windows (easy)
+
+1. Download and extract the latest [AIO pack release](https://github.com/eadmaster/RetroSubs/releases).
+2. Extract the supported roms listed in `_EXTRACT_ROMS_HERE.sfv` in the same path.
+3. Double-click on a .bat file to launch the corresponding game with the retrosub.
+
+
+## Manual
+
 1. Install the [latest version of BizHawk](https://github.com/TASEmulators/BizHawk/releases)
 2. Set "PCEHawk" as the default PCE core (menu "Config->Preferred Cores").
 3. Download [this repository](https://github.com/eadmaster/RetroSubs/archive/refs/heads/main.zip), and extract it into the "Lua" emulator subfolder (e.g. `$HOME/opt/BizHawk/Lua`)
