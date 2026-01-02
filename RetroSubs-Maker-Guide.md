@@ -14,8 +14,13 @@ The usual process consists of 4 steps:
 > [!TIP]
 > For an easy start look at the [examples](https://github.com/eadmaster/RetroSubs/wiki/Examples).
 
+
 # Adding text to an incomplete retrosub
 
+Load the [RetroSub Maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua) in BizHawk, then reach a point with untranslated lines. Save a state.
+
 <img alt="RetroSubs_maker_guide" src="https://github.com/user-attachments/assets/1f13a622-35d9-46be-85e7-925ffd4665fc" />
+
+When done load the savestate, reload the [RetroSub script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua) and test the new translated section.
 
 
