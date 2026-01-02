@@ -16,6 +16,6 @@ The usual process consists of 4 steps:
 
 # Adding text to an incomplete retrosub
 
-<img width="1500" height="868" alt="RetroSubs_maker_guide" src="https://github.com/user-attachments/assets/1f13a622-35d9-46be-85e7-925ffd4665fc" />
+<img alt="RetroSubs_maker_guide" src="https://github.com/user-attachments/assets/1f13a622-35d9-46be-85e7-925ffd4665fc" />
 
 
