@@ -30,4 +30,4 @@ The usual process consists of 4 steps:
 4. if more corrections are necessary, open the `.retrosub` file with a text editor. After saving your changes, reload the RetroSub script in BizHawk to test each correction in real-time.
 
 > [!TIP]
-> If there are duplicated hashes, you have to change the hashed memory offset and regenerate the affected lines. (Use Mesen Tile Viewer to find the correct offsets)
+> If there are duplicated hashes, you may need to change the hashed memory offset and regenerate the affected lines. (Use Mesen Tile Viewer to find the correct offsets)
