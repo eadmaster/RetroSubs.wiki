@@ -19,7 +19,7 @@ The usual process consists of 4 steps:
 
 1. Load the [RetroSub Maker script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs_maker.lua) in BizHawk, then reach a point with untranslated lines. Save a state.
 
-2. Paste the translated text, and try rendering it. Add `<br>` newlines if necessary and append to the retrosub file:
+2. Paste the translated text, and try rendering it. Add `<br>` newlines if necessary and then append to the retrosub file:
 
 <img alt="RetroSubs_maker_guide" src="https://github.com/user-attachments/assets/1f13a622-35d9-46be-85e7-925ffd4665fc" />
 
@@ -27,8 +27,7 @@ The usual process consists of 4 steps:
 
 <img alt="RetroSubs_maker_guide2" src="https://github.com/user-attachments/assets/8b65e6f0-33c0-4e36-8019-1539c3995f0a" />
 
-
-4. if more corrections are necessary, open the `.retrosub` file with a text editor. After saving your changes, reload the RetroSub script in BizHawk to test each correction in real-time.
+4. if more corrections are necessary, open the `.retrosub` file in a text editor. After saving your manual edits, reload the RetroSub script in BizHawk to test each correction in real-time.
 
 > [!TIP]
 > If there are duplicated hashes, you may need to change the hashed memory offset and regenerate the affected lines. (Use Mesen Tile Viewer to find the correct offsets)
