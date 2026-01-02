@@ -25,8 +25,6 @@ The usual process consists of 4 steps:
 
 3. Repeat the process to add more lines. When done with the new translated section, load the savestate, reload the [RetroSub script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua) and test it.
 
-<img alt="RetroSubs_maker_guide2" src="https://github.com/user-attachments/assets/2353fdf3-8fe7-4272-96ed-24c1d1fa88f6" />
-
 4. if more corrections are necessary, open the `.retrosub` file with a text editor. After saving your changes, reload the RetroSub script in BizHawk to test each correction in real-time.
 
 > [!TIP]
