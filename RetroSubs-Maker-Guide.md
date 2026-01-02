@@ -21,6 +21,8 @@ Load the [RetroSub Maker script](https://github.com/eadmaster/RetroSubs/blob/mai
 
 <img alt="RetroSubs_maker_guide" src="https://github.com/user-attachments/assets/1f13a622-35d9-46be-85e7-925ffd4665fc" />
 
-When done load the savestate, reload the [RetroSub script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua) and test the new translated section.
+When done load the savestate, reload the [RetroSub script](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs.lua) and test the new translated section:
+
+<img alt="RetroSubs_maker_guide2" src="https://github.com/user-attachments/assets/2353fdf3-8fe7-4272-96ed-24c1d1fa88f6" />
 
 
