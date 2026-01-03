@@ -27,7 +27,7 @@ The usual process consists of 4 steps:
 
 <img alt="RetroSubs_maker_guide2" src="https://github.com/user-attachments/assets/8b65e6f0-33c0-4e36-8019-1539c3995f0a" />
 
-4. if more corrections are necessary, open the `.retrosub` file in a text editor. After saving your manual edits, reload the RetroSub script in BizHawk to test each correction in real-time.
+4. if more corrections are necessary, open the `.retrosub` file in a text editor. After saving your manual edits, reload the RetroSub script in BizHawk again for testing.
 
 > [!TIP]
-> If there are duplicated hashes, you may need to change the memory offset and regenerate the affected lines. (Use Mesen Tile Viewer to find the correct offsets)
+> If there are duplicated hashes, you may need to change the memory offset and regenerate the affected lines. Use Mesen Tile Viewer to find the correct offsets.
