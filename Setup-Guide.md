@@ -24,3 +24,5 @@ EmuHawk.exe --lua=$HOME/opt/BizHawk/Lua/RetroSubs.lua  AnySupportedRom.ext
 # RetroArch
 
 [WIP](https://github.com/libretro/RetroArch/issues/6454)
+
+[Test builds here](https://github.com/eadmaster/RetroArch/releases)
