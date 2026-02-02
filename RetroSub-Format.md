@@ -12,6 +12,7 @@ The tables are only required to have these columns, in any order:
   - `<br>` = newline
   - `<clear>` = forced text clear (useful for stuck text)                          
   - `<sleep>` = sleep after current line for 1s (useful for fast-scrolling text)
+  - `<lua>` = inline lua code (useful for dynamic text injection)
 
 > [!TIP]
 > To speedup the lua script, try to reuse the same `(region, start, len)` tuple in multiple rows.
