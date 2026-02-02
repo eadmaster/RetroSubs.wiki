@@ -29,8 +29,18 @@ To change default cores in BizHawk, use the menu "Config->Preferred Cores". Then
 
 See the [mini guide](https://github.com/eadmaster/RetroSubs/wiki/RetroSubs-Maker-Guide).
 
-## Why not statically patch the ROM directly?
+## Why not statically patch the ROM?
 
 Because it's easier and faster with Lua scripting, since you are avoiding most traditional ROM hacking issues, like space limitations, text compression, font replacement, pointers rewriting, etc.
 
 [Long explanation of the differences](https://youtube.com/watch?v=9gXbcYPYpaY)
+
+## Why not using an OCR engine?
+
+Memory hashes are more reliable to match the text/context (see the [discussion here](https://github.com/bquenin/interpreter/issues/136)). 
+On the flipside, generating hashes is harder to automate.
+
+## Why not using a text hooker?
+
+While text hooking is a viable alternative for modern titles, it is often not feasible for retro games (see [this project](https://github.com/0xDC00/agent)).
+
