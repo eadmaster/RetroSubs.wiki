@@ -1,4 +1,4 @@
-## Retrosub is not loaded/found
+## Retrosub not loaded/found
 Try to copy the `.retrosub` file next to the associated ROM/cue file, and rename so it matches the filename.
 e.g.: `Momotarou Katsugeki (Japan).pce` -> `Momotarou Katsugeki (Japan).retrosub`
 
@@ -42,5 +42,11 @@ On the flipside, generating hashes is harder to automate.
 
 ## Why not using a text hooker?
 
-While text hooking is a viable alternative for modern titles, it is often not feasible for retro games (see [this project](https://github.com/0xDC00/agent)).
+While text hooking is a viable alternative for modern titles, it is often not feasible for retro games. [Related project](https://github.com/0xDC00/agent).
+
+## Real hardware support?
+
+Tecnically possible, but it requires a lot of work and extra hardware. See [this discussion for Retroachievements](https://retroachievements.org/forums/topic/21360?comment=171605).
+On FPGA boards like the Mister it should be much easier without extra parts.
+
 
