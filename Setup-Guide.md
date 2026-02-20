@@ -23,7 +23,7 @@ EmuHawk.exe --lua=$HOME/opt/BizHawk/Lua/RetroSubs.lua  AnySupportedRom.ext
 
 # RetroArch (WIP)
 
- - Install a version of Retroarch with [Lua scripting support](https://github.com/eadmaster/RetroArch/releases) (still [WIP](https://github.com/libretro/RetroArch/issues/6454))
+ - Install a version of [Retroarch with Lua scripting support](https://github.com/eadmaster/RetroArch/releases)
  - Download `RetroSubs.lua` in the same folder of the content to autoload. Rename the script to match the filename exactly. (E.g. `Momotarou Katsugeki (Japan).pce` -> `Momotarou Katsugeki (Japan).lua`)
  - Same with the `.retrosub` file, download and copy it next to the associated ROM/cue file with the same filename. e.g.: `Momotarou Katsugeki (Japan).pce` -> `Momotarou Katsugeki (Japan).retrosub`
  - Load the content normally in Retroarch and the retrosub should autostart.
