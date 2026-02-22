@@ -2,14 +2,14 @@
 
 ## Momotarou Katsugeki (PCE) 
 
-Translated menu screens, introduction and all dialogues until the end: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
+Translated menu screens, introduction and all dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)  [Demo video](https://www.youtube.com/watch?v=a1kl_M71MAo)
 
 
 ## Fray CD: Xak Gaiden (PCECD)
 
-Translated the menu screens and all dialogues until the end (voiced cutscenes excluded): [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
+Translated the menu screens and all dialogues (voiced cutscenes excluded): [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true) [Demo video](https://www.youtube.com/watch?v=JqgeYeYkqLA)
 
@@ -23,7 +23,7 @@ Translated the opening and the initial part of Sara's scenario: [markdown](https
 
 ## GS Mikami (SNES)
 
-Translated all dialogues until the end: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/GS%20Mikami%20-%20Joreishi%20wa%20Nice%20Body%20(Japan).retrosub)
+Translated all dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/GS%20Mikami%20-%20Joreishi%20wa%20Nice%20Body%20(Japan).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo9.png?raw=true)
 
