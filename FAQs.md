@@ -7,9 +7,7 @@ Well-known issue with Bizhawk, [workaround here](https://github.com/TASEmulators
 
 ## Text stuck onscreen, or not appearing after a savestate load
 
-Solution: reload the lua script:
-
-<img alt="RetroSubs_maker_guide2" src="https://github.com/user-attachments/assets/8b65e6f0-33c0-4e36-8019-1539c3995f0a" />
+Solution: reload the lua script ([shot](https://github.com/user-attachments/assets/8b65e6f0-33c0-4e36-8019-1539c3995f0a))
 
 ## Unable to find domain XXX Error
 Use these emulation cores:
