@@ -7,7 +7,9 @@ Well-known issue with Bizhawk, [workaround here](https://github.com/TASEmulators
 
 ## Text stuck onscreen, or not appearing after a savestate load
 
-Solution: reload the lua script ([shot](https://private-user-images.githubusercontent.com/925171/531548359-8b65e6f0-33c0-4e36-8019-1539c3995f0a.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Njc0NzQ4NTgsIm5iZiI6MTc2NzQ3NDU1OCwicGF0aCI6Ii85MjUxNzEvNTMxNTQ4MzU5LThiNjVlNmYwLTMzYzAtNGUzNi04MDE5LTE1MzljMzk5NWYwYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYwMTAzJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MDEwM1QyMTA5MThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iYjY2NjI3MGUxYmIxN2FkNjliYTlkMzk0MTJjZTc4OTc1ODFkOTg2ZDQ0ZWY4ZjI2MGU1MWI2MWJlOGQ4NTkzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.MxxtG13TQTOeeh_r5eERIL3kpnET8qoBvNJP756ocgs)).	
+Solution: reload the lua script:
+
+<img alt="RetroSubs_maker_guide2" src="https://github.com/user-attachments/assets/8b65e6f0-33c0-4e36-8019-1539c3995f0a" />
 
 ## Unable to find domain XXX Error
 Use these emulation cores:
