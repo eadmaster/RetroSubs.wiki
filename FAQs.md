@@ -16,6 +16,7 @@ Use these emulation cores:
 | ------------ |------ | ------------ |
 | PC Engine | PCEHawk | Beetle PCE Fast, built after [this PR](https://github.com/libretro/beetle-pce-fast-libretro/pull/236) |
 | SNES | Snes9x | Snes9x |
+| SMD/SMS/GG | Genplus-gx | Genesis-Plus-GX-Wide, built after [this PR](https://github.com/libretro/Genesis-Plus-GX-Wide/pull/35) |
 | GBx, GBA | mGBA | mGBA |
 | NDS | MelonDS | MelonDS |
 | Saturn | Saturnus  |  |
