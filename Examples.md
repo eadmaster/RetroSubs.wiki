@@ -9,11 +9,11 @@ Translated menu screens, introduction and all dialogues: [markdown](https://gith
 
 ## Fray CD: Xak Gaiden (PCECD)
 
-Translated the menu screens and all dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
+Translated the menu screens and all dialogues (only a few cutscenes are subbed): [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true) [Demo video](https://www.youtube.com/watch?v=JqgeYeYkqLA)
 
-[Alternative static patch and voiced cutscenes dub here](https://github.com/eadmaster/ezrominject/tree/main/examples/Fray%20CD%20PCECD).
+[Alternative static patch and cutscenes dub here](https://github.com/eadmaster/ezrominject/tree/main/examples/Fray%20CD%20PCECD).
 
 
 ## Trinea (SNES)
