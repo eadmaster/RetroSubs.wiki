@@ -4,16 +4,18 @@
 
 Translated menu screens, introduction and all dialogues: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Momotarou%20Katsugeki%20(J).retrosub)
 
-![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)  [Demo video](https://www.youtube.com/watch?v=a1kl_M71MAo)
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo1.png?raw=true)
+[![video1](https://img.youtube.com/vi/a1kl_M71MAo/hqdefault.jpg)](https://www.youtube.com/watch?v=a1kl_M71MAo)
 
 
 ## Fray CD: Xak Gaiden (PCECD)
 
 Translated the menu screens and all dialogues (only a few cutscenes are subbed): [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/In%20Magical%20Adventure%20-%20Fray%20CD%20-%20Xak%20Gaiden%20(Japan).retrosub)
 
-![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true) [Demo video](https://www.youtube.com/watch?v=FXnXKVdJZg8)
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo7.png?raw=true)
+[![video1](https://img.youtube.com/vi/FXnXKVdJZg8/hqdefault.jpg)](https://www.youtube.com/watch?v=FXnXKVdJZg8)
 
-[New static patch with cutscenes dub here](https://github.com/eadmaster/ezrominject/tree/main/examples/Fray%20CD%20PCECD).
+✨ [New static patch with cutscenes dub here](https://github.com/eadmaster/ezrominject/tree/main/examples/Fray%20CD%20PCECD)
 
 
 ## Trinea (SNES)
@@ -22,7 +24,7 @@ Translated the opening and the initial part of Sara's scenario: [markdown](https
 
 ![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo4.png?raw=true)
 
-[New more complete static patch here](https://www.romhacking.net/translations/7718/).
+✨ [New more complete static patch here](https://www.romhacking.net/translations/7718/)
 
 
 ## GS Mikami (SNES)
