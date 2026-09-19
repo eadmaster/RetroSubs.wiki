@@ -20,7 +20,9 @@ Translated the menu screens and all dialogues (only a few cutscenes are subbed):
 
 Translated the opening and the initial part of Sara's scenario: [markdown](https://github.com/eadmaster/RetroSubs/blob/main/RetroSubs/Trinea%20(Japan).retrosub)
 
-![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo4.png?raw=true) [Demo video](https://www.youtube.com/watch?v=ZuziMDyZ-W4)
+![](https://github.com/eadmaster/RetroSubs/blob/main/shots/demo4.png?raw=true)
+
+[New more complete static patch here](https://www.romhacking.net/translations/7718/).
 
 
 ## GS Mikami (SNES)
